@@ -1,4 +1,4 @@
-# Cờ Caro AI
+# Cờ Caro 
 
 Ứng dụng Android native **Cờ Caro AI** được xây dựng hoàn toàn bằng **Kotlin** và **Jetpack Compose**, hoạt động **100% offline**, không cần API key, không yêu cầu đăng nhập và không xin bất kỳ quyền truy cập nào trên thiết bị.
 

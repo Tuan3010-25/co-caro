@@ -1,4 +1,4 @@
-# Cờ Caro AI
+# Cờ Caro 
 
 Ứng dụng Android chơi cờ caro với máy, chạy hoàn toàn offline.
 Bài tập số 2, học phần Phát triển ứng dụng trên thiết bị di động (Android), mã TEE0419.

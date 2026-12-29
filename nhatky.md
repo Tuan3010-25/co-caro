@@ -105,11 +105,9 @@ Cờ caro là trò chơi quen thuộc với học sinh, sinh viên nhưng cần 
 2. **Điện thoại thật:** bật USB debugging trong Tùy chọn nhà phát triển, cắm cáp. **Máy ảo:** tạo thiết bị trong Device Manager.
 3. Chọn thiết bị và bấm **Run**.
 
-
-![Chạy ứng dụng 1](images/10.png)
-
-![Chạy ứng dụng 2](images/11.png)
-
-![Chạy ứng dụng 3](images/12.png)
-
+<p>
+  <img src="images/10.png" width="250">
+  <img src="images/11.png" width="250">
+  <img src="images/12.png" width="250">
+</p>
 

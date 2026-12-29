@@ -1,0 +1,6 @@
+{
+  "name": "Cờ Caro AI",
+  "description": "Trò chơi Cờ Caro 15x15 chơi offline với 3 mức độ AI (Dễ, Vừa, Khó) và luật chặn hai đầu chuẩn Việt Nam.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

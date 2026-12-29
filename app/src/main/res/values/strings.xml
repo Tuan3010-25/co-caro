@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Cờ Caro AI</string>
+    <string name="app_subtitle">Bàn 15×15 • Luật chặn hai đầu • Chơi offline</string>
+    <string name="btn_start_game">Bắt đầu ván mới</string>
+    <string name="btn_continue_game">Tiếp tục ván đang chơi</string>
+    <string name="btn_stats">Thống kê</string>
+    <string name="btn_rules">Luật chơi</string>
+    <string name="btn_undo">Hoàn tác</string>
+    <string name="btn_hint">Gợi ý</string>
+    <string name="btn_new_game">Ván mới</string>
+    <string name="btn_play_again">Chơi lại</string>
+    <string name="btn_back_home">Về trang chủ</string>
+    <string name="btn_view_board">Xem bàn cờ</string>
+    <string name="btn_close">Đóng</string>
+    <string name="btn_reset_stats">Xóa thống kê</string>
+    <string name="ai_thinking">Máy đang nghĩ...</string>
+    <string name="cd_back">Quay lại trang chủ</string>
+    <string name="cd_zoom_in">Phóng to bàn cờ</string>
+    <string name="cd_zoom_out">Thu nhỏ bàn cờ</string>
+    <string name="cd_zoom_reset">Đặt lại góc nhìn</string>
+    <string name="cd_hero_banner">Minh họa bàn Cờ Caro bằng tre với quân X đỏ và O xanh</string>
+    <string name="author_credit">Tác giả: Nghiêm Văn Tuấn • MSV: K235480106076 • Lớp: K59KTP.K01</string>
+</resources>
